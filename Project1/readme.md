@@ -14,7 +14,6 @@ An interactive two-page Power BI report that shows where a retail superstore mak
 ## 🛠️ Skills demonstrated
 Data cleaning in Power Query · KPI cards and bar charts · Slicers and page filters · Cross-filtering · Drillthrough navigation
 
- Screenshots: add images to a "screenshots" folder, then delete this line and the closing arrow line.
 ## 📸 Preview
 ![Overview page](Screenshorts/Overview.png)
 ![Order details page](Screenshorts/Report.png)
