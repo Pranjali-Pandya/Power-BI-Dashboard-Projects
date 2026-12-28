@@ -16,9 +16,8 @@ Data cleaning in Power Query · KPI cards and bar charts · Slicers and page fil
 
  Screenshots: add images to a "screenshots" folder, then delete this line and the closing arrow line.
 ## 📸 Preview
-![Overview page](screenshots/overview.png)
-![Order details page](screenshots/details.png)
-
+![Overview page](Screenshorts/Overview.png)
+![Order details page](Screenshorts/Report.png)
 
 ## 📄 Report pages
 
