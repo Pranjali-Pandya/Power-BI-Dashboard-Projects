@@ -15,10 +15,9 @@ An interactive two-page Power BI report that shows where a retail superstore mak
 Data cleaning in Power Query · KPI cards and bar charts · Slicers and page filters · Cross-filtering · Drillthrough navigation
 
 ## 📸 Preview
-![Overview page](Screenshorts/Overview.png)
-![Order details page](Screenshorts/Report.png)
+<img width="1162" height="697" alt="Report" src="https://github.com/user-attachments/assets/1e51edfb-ed31-48e0-91cb-c92fbffe212e" />
+<img width="1146" height="692" alt="Overview" src="https://github.com/user-attachments/assets/9cbf5c30-7320-4495-8334-b08ca90bbcff" />
 
-## 📄 Report pages
 
 ### Page 1: Performance overview
 - **KPI cards:** total Sales, Profit, Quantity and Discount
